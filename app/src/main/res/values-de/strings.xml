@@ -1,0 +1,349 @@
+<resources>
+    <string name="app_name">Ausgaben-Tracker</string>
+
+    <!-- Brand & Navigation -->
+    <string name="brand_quantum_ledger">QUANTUM LEDGER</string>
+    <string name="splash_tagline">AUSGABEN-TRACKER  •  SPLITWISE-ENGINE</string>
+    <string name="nav_home">Start</string>
+    <string name="nav_activity">Verlauf</string>
+    <string name="nav_analytics">Analyse</string>
+    <string name="nav_splitwise">Splitwise</string>
+    <string name="nav_vault">Tresor</string>
+
+    <!-- Common Actions & Labels -->
+    <string name="action_add">Hinzufügen</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_back">Zurück</string>
+    <string name="action_skip">Überspringen</string>
+    <string name="action_continue">Weiter</string>
+    <string name="action_undo">Rückgängig</string>
+    <string name="action_create">Erstellen</string>
+    <string name="action_manage">Verwalten</string>
+    <string name="action_see_all">Alle ansehen</string>
+    <string name="action_clear">Leeren</string>
+    <string name="action_search">Suchen</string>
+    <string name="cd_settings">Einstellungen</string>
+    <string name="cd_add_transaction">Transaktion hinzufügen</string>
+    <string name="cd_recurring">Wiederkehrend</string>
+    <string name="cd_budget_alert">Budgetwarnung</string>
+    <string name="label_all">Alle</string>
+    <string name="label_iq">IQ</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_launch">Ausgaben-Tracker starten</string>
+    <string name="onboarding_slide1_badge">ECHTZEIT-TELEMETRIE</string>
+    <string name="onboarding_slide1_title">Jedes Konto.\nVoller Durchblick.</string>
+    <string name="onboarding_slide1_subtitle">Verfolge Girokonten, Karten, Bargeld und Wallets in einem Room-Ledger mit Ausgabenprognosen und Finanz-IQ.</string>
+    <string name="onboarding_slide1_card_label">Prognose Monatsende</string>
+    <string name="onboarding_slide1_card_status" formatted="false">60,6 % Sparquote • Optimal</string>
+    <string name="onboarding_slide1_feat1_title">Interaktive Ring- &amp; Puls-Diagramme</string>
+    <string name="onboarding_slide1_feat1_body">Tippe auf Ausgabenringe, filtere nach Händler oder Tag und exportiere jederzeit CSV-Berichte.</string>
+    <string name="onboarding_slide1_feat2_title">Sofortige Kontoumbuchungen</string>
+    <string name="onboarding_slide1_feat2_body">Salden bleiben über Giro-, Kreditkarten- und Sparkonten automatisch synchron.</string>
+
+    <string name="onboarding_slide2_badge">SPLITWISE INTEGRIERT</string>
+    <string name="onboarding_slide2_title">Rechnungen 4-fach teilen.\nSchulden vereinfachen.</string>
+    <string name="onboarding_slide2_subtitle">Keine zweite App nötig. Teile Ausgaben mit Freunden oder Mitbewohnern und begleiche sie mit minimalen Transfers.</string>
+    <string name="onboarding_slide2_sample_group">Kyoto Cyber-Trip</string>
+    <string name="onboarding_slide2_sample_meta">4 Mitglieder • Schuldenvereinfachung aktiv</string>
+    <string name="onboarding_slide2_sample_pair">Maya → Du</string>
+    <string name="onboarding_slide2_feat1_title">1-Tap Ausgleich &amp; Sync</string>
+    <string name="onboarding_slide2_feat1_body">Begleiche Beträge direkt in der Gruppe und übernimm sie optional in dein persönliches Konto.</string>
+
+    <string name="onboarding_slide3_badge">FINANZ-TRESOR</string>
+    <string name="onboarding_slide3_title">Smarte Budgets,\nZiele &amp; Abos.</string>
+    <string name="onboarding_slide3_subtitle">Vermeide Mehrausgaben mit Kategorielimits, Sparzielen und Abonnement-Tracking.</string>
+    <string name="onboarding_slide3_sample_budget">Limit Essen &amp; Dining</string>
+    <string name="onboarding_slide3_sample_goal">Sparziel Tokio-Reise</string>
+    <string name="onboarding_slide3_feat1_title">Schwellenwert-Warnungen</string>
+    <string name="onboarding_slide3_feat1_body">Visuelle Warnungen erscheinen automatisch, bevor monatliche Limits überschritten werden.</string>
+    <string name="onboarding_slide3_feat2_title">1-Tap Abo-Buchung</string>
+    <string name="onboarding_slide3_feat2_body">Verfolge wöchentliche, monatliche und jährliche Abos und buche Zahlungen mit einem Tipp.</string>
+    <string name="onboarding_slide3_feat3_title">Adaptives Material 3</string>
+    <string name="onboarding_slide3_feat3_body">Passt sich deinem Android-Hintergrundbild an oder nutzt das Cyber-FinTech-Design.</string>
+
+    <string name="onboarding_slide4_badge">EINRICHTUNG ABSCHLIESSEN</string>
+    <string name="onboarding_slide4_title">Mach es zu deinem.</string>
+    <string name="onboarding_slide4_subtitle">Passe Profil, Währung und Material-3-Design an. Alle Einstellungen lassen sich später jederzeit ändern.</string>
+    <string name="onboarding_name_label">Dein Name</string>
+    <string name="onboarding_currency_label">Hauptwährung</string>
+    <string name="theme_appearance_label">Design-Modus</string>
+    <string name="dynamic_color_title">Material You Dynamische Farben</string>
+    <string name="dynamic_color_subtitle_short">An Hintergrundbild anpassen (aus = Cyber-FinTech)</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_default">Willkommen!</string>
+    <string name="welcome_user">Willkommen zurück, %1$s</string>
+    <string name="total_net_balance">Netto-Gesamtsaldo</string>
+    <string name="label_income">Einnahmen</string>
+    <string name="label_expense">Ausgaben</string>
+    <string name="label_transfer">Umbuchung</string>
+    <string name="label_split_owed">Dir geschuldet</string>
+    <string name="label_you_owe">Du schuldest</string>
+    <string name="quick_split_bill">Teilen</string>
+    <string name="section_accounts_wallets">Konten &amp; Wallets</string>
+    <string name="new_account">Neues Konto</string>
+    <string name="spend_pulse_title">7-Tage-Ausgabenpuls</string>
+    <string name="projected_month_spend">Prognose Monatsausgaben: %1$s</string>
+    <string name="percent_saved">%1$d%% Gespart</string>
+    <string name="section_monthly_budgets">Monatsbudgets</string>
+    <string name="section_upcoming_recurring">Anstehende Abos</string>
+    <string name="section_recent_activity">Letzte Aktivitäten</string>
+    <string name="empty_recent_transactions">Noch keine Transaktionen. Tippe oben auf Ausgaben oder Einnahmen für deinen ersten Eintrag.</string>
+    <string name="add_account_title">Finanzkonto hinzufügen</string>
+    <string name="account_name_hint">Kontoname (z. B. Saphir-Karte)</string>
+    <string name="starting_balance_hint">Startsaldo</string>
+    <string name="last_four_hint">Letzte 4</string>
+    <string name="account_type_label">Kontotyp</string>
+    <string name="save_account">Konto speichern</string>
+    <string name="default_main_wallet">Haupt-Wallet</string>
+
+    <!-- Charts -->
+    <string name="chart_no_7day_activity">Keine Aktivität in den letzten 7 Tagen</string>
+    <string name="chart_no_expense_data">Keine Ausgabendaten für diesen Zeitraum</string>
+    <string name="chart_total_spend">Gesamtausgaben</string>
+
+    <!-- Transactions & Add/Edit Sheet -->
+    <string name="activity_ledger_header">BUCHUNGSVERLAUF</string>
+    <string name="transactions_title">Transaktionen</string>
+    <string name="search_transactions_hint">Händler, Titel, Tag oder Notiz suchen…</string>
+    <string name="entries_count">%1$d Einträge</string>
+    <string name="filtered_summary">Gefilterte Übersicht</string>
+    <string name="summary_in">Rein</string>
+    <string name="summary_out">Raus</string>
+    <string name="empty_filtered_transactions">Keine passenden Transaktionen gefunden. Filter zurücksetzen oder + antippen.</string>
+    <string name="deleted_transaction_msg">„%1$s“ gelöscht</string>
+    <string name="record_transaction_title">Transaktion erfassen</string>
+    <string name="edit_transaction_title">Transaktion bearbeiten</string>
+    <string name="amount_with_currency">Betrag (%1$s)</string>
+    <string name="transaction_title_hint">Titel (z. B. Supermarkt, Taxi, Gehalt)</string>
+    <string name="category_label">Kategorie</string>
+    <string name="from_account_label">Quellkonto</string>
+    <string name="account_label">Konto</string>
+    <string name="to_account_label">Zielkonto</string>
+    <string name="auto_wallet_notice">Für diesen Eintrag wird automatisch ein „Haupt-Wallet“-Konto erstellt.</string>
+    <string name="payment_method_label">Zahlungsart</string>
+    <string name="merchant_label">Händler</string>
+    <string name="tags_label">Tags (Komma)</string>
+    <string name="notes_optional_label">Notizen (optional)</string>
+    <string name="recurring_transaction_title">Wiederkehrende Buchung</string>
+    <string name="recurring_transaction_subtitle">Im Abo-Zeitplan markieren</string>
+    <string name="split_with_group_prompt">Gleichmäßig in einer Splitwise-Gruppe teilen?</string>
+    <string name="personal_only_chip">Nur Persönlich</string>
+    <string name="save_transaction">Transaktion speichern</string>
+    <string name="update_transaction">Transaktion aktualisieren</string>
+
+    <!-- Analytics -->
+    <string name="analytics_header">FINANZ-TELEMETRIE</string>
+    <string name="analytics_title">Analyse</string>
+    <string name="export_csv_subject">Ausgaben-Tracker CSV-Export</string>
+    <string name="export_csv_chooser">CSV-Verlauf exportieren</string>
+    <string name="cd_export_csv">CSV exportieren</string>
+    <string name="csv_button">CSV</string>
+    <string name="net_cash_flow">Netto-Cashflow</string>
+    <string name="savings_rate_value">Sparquote: %1$s%%</string>
+    <string name="daily_burn_rate">Tägliche Ausgaben</string>
+    <string name="per_day_suffix">/T</string>
+    <string name="projected_short">Prog.: %1$s</string>
+    <string name="category_breakdown">Nach Kategorien</string>
+    <string name="category_breakdown_hint">Tippe auf ein Segment für Details</string>
+    <string name="spending_velocity_title">7-Tage-Ausgabentempo</string>
+    <string name="payment_channels_title">Zahlungskanäle</string>
+
+    <!-- Vault (Budgets, Goals, Subscriptions) -->
+    <string name="vault_header">PLANUNG &amp; ABOS</string>
+    <string name="vault_title">Finanz-Tresor</string>
+    <string name="vault_tab_budgets">Budgets</string>
+    <string name="vault_tab_goals">Ziele</string>
+    <string name="vault_tab_subscriptions">Abos</string>
+    <string name="monthly_category_budgets">Monatliche Kategoriebudgets</string>
+    <string name="add_budget">Budget hinzufügen</string>
+    <string name="empty_budgets">Noch keine Budgets festgelegt. Setze Limits für Echtzeit-Warnungen.</string>
+    <string name="over_by_amount">Um %1$s überschritten</string>
+    <string name="remaining_left">%1$s übrig</string>
+    <string name="cd_delete_budget">Budget löschen</string>
+    <string name="spent_label">Ausgegeben: %1$s</string>
+    <string name="cap_label">Limit: %1$s</string>
+    <string name="savings_targets">Sparziele</string>
+    <string name="new_goal">Neues Ziel</string>
+    <string name="empty_goals">Erstelle ein Sparziel für Reisen, Notgroschen oder Anschaffungen.</string>
+    <string name="target_date_label">Zieldatum: %1$s</string>
+    <string name="cd_delete_goal">Ziel löschen</string>
+    <string name="estimated_monthly_load">Geschätzte Monatslast</string>
+    <string name="subscription_meta">%1$s • %2$s • Nächste %3$s</string>
+    <string name="pay_and_log_now">Zahlen &amp; Buchen</string>
+    <string name="cd_delete_subscription">Abo löschen</string>
+    <string name="set_monthly_budget">Monatsbudget festlegen</string>
+    <string name="monthly_limit_label">Monatslimit</string>
+    <string name="save_budget">Budget speichern</string>
+    <string name="create_savings_goal">Sparziel erstellen</string>
+    <string name="goal_name_hint">Zielname (z. B. Europareise)</string>
+    <string name="target_amount_label">Zielbetrag</string>
+    <string name="initial_saved_label">Bereits gesparter Betrag</string>
+    <string name="save_goal">Ziel speichern</string>
+    <string name="add_subscription">Abo hinzufügen</string>
+    <string name="service_name_hint">Dienstname (z. B. Netflix, iCloud)</string>
+    <string name="amount_label">Betrag</string>
+    <string name="save_subscription">Abo speichern</string>
+
+    <!-- Splitwise -->
+    <string name="splitwise_header">GETEILTE AUSGABEN</string>
+    <string name="splitwise_title">Splitwise-Zentrale</string>
+    <string name="new_group">Neue Gruppe</string>
+    <string name="overall_net_split">Gesamt-Split-Saldo</string>
+    <string name="you_are_owed_amount">Dir werden %1$s geschuldet</string>
+    <string name="you_owe_amount">Du schuldest %1$s</string>
+    <string name="all_groups_settled">Alle Gruppen ausgeglichen</string>
+    <string name="owed_to_you">Dir geschuldet</string>
+    <string name="you_owe_lower">Du schuldest</string>
+    <string name="your_groups_count">Deine Gruppen (%1$d)</string>
+    <string name="empty_split_groups">Noch keine Gruppen. Erstelle eine Gruppe für Reisen, WG oder Essen.</string>
+    <string name="group_meta">%1$d Mitglieder • Gesamt %2$s</string>
+    <string name="settled_label">Ausgeglichen</string>
+    <string name="owed_to_you_lower">dir geschuldet</string>
+    <string name="more_debts_suffix"> (+%1$d mehr)</string>
+    <string name="create_split_group">Split-Gruppe erstellen</string>
+    <string name="group_name_hint">Gruppenname (z. B. Bali-Trip, WG)</string>
+    <string name="description_optional_label">Beschreibung (optional)</string>
+    <string name="group_type_label">Gruppentyp</string>
+    <string name="members_hint">Mitglieder (kommagetrennt, Du inklusive)</string>
+    <string name="members_placeholder">z. B. Maya, Liam, Zara</string>
+    <string name="create_group_count">Gruppe erstellen (%1$d Mitglieder)</string>
+    <string name="default_group_title">Gruppe</string>
+    <string name="cd_back">Zurück</string>
+    <string name="cd_add_member">Mitglied hinzufügen</string>
+    <string name="cd_delete_group">Gruppe löschen</string>
+    <string name="cd_add_split_expense">Geteilte Ausgabe hinzufügen</string>
+    <string name="loading_group">Gruppe wird geladen…</string>
+    <string name="total_group_spend">Gruppenausgaben gesamt: %1$s</string>
+    <string name="all_settled_up">Alles beglichen!</string>
+    <string name="action_settle">Ausgleichen</string>
+    <string name="tab_expenses_count">Ausgaben (%1$d)</string>
+    <string name="tab_balances_debts">Salden &amp; Schulden</string>
+    <string name="empty_group_expenses">Noch keine Ausgaben in dieser Gruppe. Tippe auf + um zu teilen!</string>
+    <string name="simplified_debts_title">Vereinfachte Schulden (Min. Transfers)</string>
+    <string name="group_completely_settled">Alle in dieser Gruppe sind vollständig ausgeglichen!</string>
+    <string name="cd_owes">schuldet</string>
+    <string name="member_net_balances">Netto-Salden der Mitglieder</string>
+    <string name="add_group_member_title">Gruppenmitglied hinzufügen</string>
+    <string name="friend_name_hint">Name des Freundes</string>
+    <string name="delete_group_confirm_title">%1$s löschen?</string>
+    <string name="delete_group_confirm_body">Dadurch werden alle Gruppenausgaben und Salden dauerhaft gelöscht.</string>
+    <string name="someone_fallback">Jemand</string>
+    <string name="member_fallback">Mitglied</string>
+    <string name="payer_paid_receiver">%1$s zahlte an %2$s</string>
+    <string name="settlement_timestamp">Ausgleich • %1$s</string>
+    <string name="payer_paid_amount_split">%1$s zahlte %2$s (%3$s) • %4$s</string>
+    <string name="you_lent">du hast verliehen</string>
+    <string name="you_borrowed">du hast geliehen</string>
+    <string name="cd_delete_expense">Ausgabe löschen</string>
+    <string name="add_split_expense">Geteilte Ausgabe hinzufügen</string>
+    <string name="split_description_hint">Beschreibung (z. B. Abendessen, Taxi, Hotel)</string>
+    <string name="total_amount_currency">Gesamtbetrag (%1$s)</string>
+    <string name="paid_by_label">Bezahlt von</string>
+    <string name="split_method_label">Aufteilung</string>
+    <string name="log_in_personal_tracker">Im persönlichen Tracker buchen</string>
+    <string name="sync_share_subtitle">Deinen Anteil/Zahlung ins persönliche Konto übernehmen</string>
+    <string name="save_split_expense">Ausgabe speichern</string>
+    <string name="settle_up_title">Schulden begleichen</string>
+    <string name="payer_who_paid">Zahler (Wer zahlt)</string>
+    <string name="recipient_who_received">Empfänger (Wer erhält)</string>
+    <string name="settlement_amount_currency">Ausgleichsbetrag (%1$s)</string>
+    <string name="note_label">Notiz</string>
+    <string name="default_settlement_note">Über Ausgaben-Tracker beglichen</string>
+    <string name="also_log_personal">Auch im persönlichen Konto buchen</string>
+    <string name="record_settlement">Ausgleich speichern</string>
+    <string name="member_you">Du</string>
+    <string name="friend_fallback">Freund</string>
+    <string name="split_title_suffix">%1$s (Geteilt)</string>
+    <string name="split_sync_note">Aus Splitwise-Gruppe synchronisiert</string>
+    <string name="settled_up_note">Beglichen</string>
+    <string name="paid_friend_splitwise">An %1$s gezahlt (Splitwise)</string>
+    <string name="received_from_friend">Von %1$s erhalten</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Einstellungen &amp; Material Theme</string>
+    <string name="display_name_label">Anzeigename</string>
+    <string name="monthly_income_target_label">Monatliches Einkommensziel (%1$s)</string>
+    <string name="apply_profile">Profil anwenden</string>
+    <string name="currency_label">Währung</string>
+    <string name="dynamic_color_subtitle_long">Farben an Hintergrundbild anpassen (aus = Cyber-FinTech)</string>
+    <string name="replay_onboarding">Einführung wiederholen</string>
+    <string name="clear_all_data">Alle Daten löschen</string>
+
+    <!-- Split Validation Errors -->
+    <string name="split_err_amount_positive">Der Betrag muss größer als null sein.</string>
+    <string name="split_err_select_member">Wähle mindestens ein Mitglied zum Teilen.</string>
+    <string name="split_err_exact_mismatch">Genaue Beträge weichen um %1$s vom Gesamtbetrag ab</string>
+    <string name="split_err_percent_sum">Prozentsätze müssen 100%% ergeben (aktuell %1$s%%)</string>
+    <string name="split_err_shares_positive">Gesamtanteile müssen größer als 0 sein.</string>
+
+    <!-- Enums: Categories -->
+    <string name="cat_food">Essen &amp; Trinken</string>
+    <string name="cat_groceries">Lebensmittel</string>
+    <string name="cat_transport">Transport</string>
+    <string name="cat_shopping">Einkaufen</string>
+    <string name="cat_housing">Wohnen &amp; Miete</string>
+    <string name="cat_utilities">Nebenkosten</string>
+    <string name="cat_entertainment">Unterhaltung</string>
+    <string name="cat_health">Gesundheit &amp; Fitness</string>
+    <string name="cat_travel">Reisen</string>
+    <string name="cat_subscriptions">Abonnements</string>
+    <string name="cat_education">Bildung</string>
+    <string name="cat_salary">Gehalt</string>
+    <string name="cat_freelance">Freiberuflich</string>
+    <string name="cat_investment">Investitionen</string>
+    <string name="cat_other">Sonstiges</string>
+
+    <!-- Enums: Payment Methods -->
+    <string name="pm_card">Karte</string>
+    <string name="pm_upi">Sofortzahlung</string>
+    <string name="pm_cash">Bargeld</string>
+    <string name="pm_bank_transfer">Überweisung</string>
+    <string name="pm_wallet">Digitales Wallet</string>
+    <string name="pm_crypto">Krypto</string>
+
+    <!-- Enums: Recurrence -->
+    <string name="rec_weekly">Wöchentlich</string>
+    <string name="rec_monthly">Monatlich</string>
+    <string name="rec_yearly">Jährlich</string>
+
+    <!-- Enums: Account Types -->
+    <string name="acc_checking">Girokonto</string>
+    <string name="acc_savings">Sparkonto</string>
+    <string name="acc_credit_card">Kreditkarte</string>
+    <string name="acc_cash">Bargeld</string>
+    <string name="acc_wallet">Digitales Wallet</string>
+    <string name="acc_investment">Anlagekonto</string>
+
+    <!-- Enums: Transaction Types -->
+    <string name="tx_type_expense">Ausgabe</string>
+    <string name="tx_type_income">Einnahme</string>
+    <string name="tx_type_transfer">Umbuchung</string>
+
+    <!-- Enums: Group Types -->
+    <string name="grp_home">Zuhause</string>
+    <string name="grp_trip">Reise</string>
+    <string name="grp_couple">Paar</string>
+    <string name="grp_work">Arbeit</string>
+    <string name="grp_friends">Freunde</string>
+    <string name="grp_other">Sonstiges</string>
+
+    <!-- Enums: Split Types -->
+    <string name="split_equal">Gleich</string>
+    <string name="split_exact">Genau</string>
+    <string name="split_percentage">Prozent</string>
+    <string name="split_shares">Anteile</string>
+
+    <!-- Enums: Analytics Period -->
+    <string name="period_this_month">Dieser Monat</string>
+    <string name="period_last_month">Letzter Monat</string>
+    <string name="period_last_30_days">Letzte 30 Tage</string>
+
+    <!-- Enums: Theme Mode -->
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_light">Hell</string>
+</resources>

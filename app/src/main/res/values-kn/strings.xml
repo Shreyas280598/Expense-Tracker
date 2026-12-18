@@ -1,0 +1,349 @@
+<resources>
+    <string name="app_name">ಖರ್ಚು ಟ್ರ್ಯಾಕರ್</string>
+
+    <!-- Brand & Navigation -->
+    <string name="brand_quantum_ledger">ಕ್ವಾಂಟಮ್ ಲೆಡ್ಜರ್</string>
+    <string name="splash_tagline">ಖರ್ಚು ಟ್ರ್ಯಾಕರ್  •  ಸ್ಪ್ಲಿಟ್‌ವೈಸ್ ಎಂಜಿನ್</string>
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_activity">ಚಟುವಟಿಕೆ</string>
+    <string name="nav_analytics">ವಿಶ್ಲೇಷಣೆ</string>
+    <string name="nav_splitwise">ಸ್ಪ್ಲಿಟ್‌ವೈಸ್</string>
+    <string name="nav_vault">ವಾಲ್ಟ್</string>
+
+    <!-- Common Actions & Labels -->
+    <string name="action_add">ಸೇರಿಸಿ</string>
+    <string name="action_save">ಉಳಿಸಿ</string>
+    <string name="action_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="action_delete">ಅಳಿಸಿ</string>
+    <string name="action_back">ಹಿಂದಕ್ಕೆ</string>
+    <string name="action_skip">ಬಿಟ್ಟುಬಿಡಿ</string>
+    <string name="action_continue">ಮುಂದುವರಿಸಿ</string>
+    <string name="action_undo">ರದ್ದುಗೊಳಿಸಿ</string>
+    <string name="action_create">ರಚಿಸಿ</string>
+    <string name="action_manage">ನಿರ್ವಹಿಸಿ</string>
+    <string name="action_see_all">ಎಲ್ಲವನ್ನೂ ನೋಡಿ</string>
+    <string name="action_clear">ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="action_search">ಹುಡುಕಿ</string>
+    <string name="cd_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="cd_add_transaction">ವಹಿವಾಟು ಸೇರಿಸಿ</string>
+    <string name="cd_recurring">ಪುನರಾವರ್ತಿತ</string>
+    <string name="cd_budget_alert">ಬಜೆಟ್ ಎಚ್ಚರಿಕೆ</string>
+    <string name="label_all">ಎಲ್ಲಾ</string>
+    <string name="label_iq">IQ</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_launch">ಖರ್ಚು ಟ್ರ್ಯಾಕರ್ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="onboarding_slide1_badge">ರಿಯಲ್-ಟೈಮ್ ಟೆಲಿಮೆಟ್ರಿ</string>
+    <string name="onboarding_slide1_title">ಪ್ರತಿ ಖಾತೆ.\nಸಂಪೂರ್ಣ ಸ್ಪಷ್ಟತೆ.</string>
+    <string name="onboarding_slide1_subtitle">ಖರ್ಚು ಮುನ್ಸೂಚನೆ ಮತ್ತು ಫೈನಾನ್ಷಿಯಲ್ IQ ಜೊತೆಗೆ Room-ಆಧಾರಿತ ಲೆಡ್ಜರ್‌ನಲ್ಲಿ ಚೆಕಿಂಗ್, ಕಾರ್ಡ್‌ಗಳು, ನಗದು ಮತ್ತು ವ್ಯಾಲೆಟ್‌ಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.</string>
+    <string name="onboarding_slide1_card_label">ತಿಂಗಳ ಅಂತ್ಯದ ಅಂದಾಜು</string>
+    <string name="onboarding_slide1_card_status" formatted="false">60.6% ಉಳಿತಾಯ ದರ • ಖರ್ಚು ಸಮತೋಲಿತ</string>
+    <string name="onboarding_slide1_feat1_title">ಇಂಟರಾಕ್ಟಿವ್ ಡೋನಟ್ ಮತ್ತು ಪಲ್ಸ್ ಚಾರ್ಟ್‌ಗಳು</string>
+    <string name="onboarding_slide1_feat1_body">ಖರ್ಚು ಉಂಗುರಗಳ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ, ವ್ಯಾಪಾರಿ ಅಥವಾ ಟ್ಯಾಗ್ ಮೂಲಕ ಫಿಲ್ಟರ್ ಮಾಡಿ ಮತ್ತು ಯಾವಾಗ ಬೇಕಾದರೂ CSV ವರದಿಗಳನ್ನು ರಫ್ತು ಮಾಡಿ.</string>
+    <string name="onboarding_slide1_feat2_title">ತ್ವರಿತ ಖಾತೆ ವರ್ಗಾವಣೆಗಳು</string>
+    <string name="onboarding_slide1_feat2_body">ಚೆಕಿಂಗ್, ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ ಮತ್ತು ಉಳಿತಾಯ ಖಾತೆಗಳ ಬ್ಯಾಲೆನ್ಸ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸಿಂಕ್ ಆಗಿರುತ್ತದೆ.</string>
+
+    <string name="onboarding_slide2_badge">ಸ್ಪ್ಲಿಟ್‌ವೈಸ್ ಒಳಗೊಂಡಿದೆ</string>
+    <string name="onboarding_slide2_title">4 ರೀತಿಯಲ್ಲಿ ಬಿಲ್ ಹಂಚಿ.\nಪ್ರತಿ ಬಾಕಿ ಸರಳಗೊಳಿಸಿ.</string>
+    <string name="onboarding_slide2_subtitle">ಎರಡನೇ ಆ್ಯಪ್ ಅಗತ್ಯವಿಲ್ಲ. ಸ್ನೇಹಿತರು, ರೂಮ್‌ಮೇಟ್‌ಗಳು ಅಥವಾ ಪ್ರವಾಸ ತಂಡಗಳೊಂದಿಗೆ ಖರ್ಚು ಹಂಚಿ ಕನಿಷ್ಠ ವರ್ಗಾವಣೆಗಳಲ್ಲಿ ತೀರಿಸಿ.</string>
+    <string name="onboarding_slide2_sample_group">ಕ್ಯೋಟೋ ಸೈಬರ್ ಪ್ರವಾಸ</string>
+    <string name="onboarding_slide2_sample_meta">4 ಸದಸ್ಯರು • ಸಾಲ ಸರಳೀಕರಣ ಸಕ್ರಿಯ</string>
+    <string name="onboarding_slide2_sample_pair">ಮಾಯಾ → ನೀವು</string>
+    <string name="onboarding_slide2_feat1_title">ಒಂದು ಟ್ಯಾಪ್‌ನಲ್ಲಿ ತೀರಿಸಿ ಮತ್ತು ಸಿಂಕ್ ಮಾಡಿ</string>
+    <string name="onboarding_slide2_feat1_body">ಗುಂಪಿನಲ್ಲಿ ಬಾಕಿ ತೀರಿಸಿ ಮತ್ತು ಬಯಸಿದರೆ ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಲೆಡ್ಜರ್‌ಗೂ ಪಾವತಿಯನ್ನು ದಾಖಲಿಸಿ.</string>
+
+    <string name="onboarding_slide3_badge">ಫೈನಾನ್ಷಿಯಲ್ ವಾಲ್ಟ್</string>
+    <string name="onboarding_slide3_title">ಸ್ಮಾರ್ಟ್ ಬಜೆಟ್‌ಗಳು,\nಗುರಿಗಳು ಮತ್ತು ಚಂದಾದಾರಿಕೆಗಳು.</string>
+    <string name="onboarding_slide3_subtitle">ವರ್ಗದ ಮಿತಿಗಳು, ಸ್ವಯಂಚಾಲಿತ ಗುರಿ ಬೂಸ್ಟ್ ಮತ್ತು ಚಂದಾದಾರಿಕೆ ಟ್ರ್ಯಾಕಿಂಗ್ ಮೂಲಕ ಹೆಚ್ಚುವರಿ ಖರ್ಚನ್ನು ತಡೆಯಿರಿ.</string>
+    <string name="onboarding_slide3_sample_budget">ಆಹಾರ ಮತ್ತು ಡೈನಿಂಗ್ ಮಿತಿ</string>
+    <string name="onboarding_slide3_sample_goal">ಟೋಕಿಯೋ ಪ್ರವಾಸ ಗುರಿ</string>
+    <string name="onboarding_slide3_feat1_title">ಮಿತಿ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="onboarding_slide3_feat1_body">ಮಾಸಿಕ ವರ್ಗದ ಮಿತಿಯನ್ನು ದಾಟುವ ಮೊದಲೇ ದೃಶ್ಯ ಎಚ್ಚರಿಕೆಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕಾಣಿಸುತ್ತವೆ.</string>
+    <string name="onboarding_slide3_feat2_title">1-ಟ್ಯಾಪ್ ಚಂದಾದಾರಿಕೆ ದಾಖಲಾತಿ</string>
+    <string name="onboarding_slide3_feat2_body">ವಾರ, ತಿಂಗಳು ಮತ್ತು ವಾರ್ಷಿಕ ಬಿಲ್‌ಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಪಾವತಿ ದಾಖಲಿಸಿ.</string>
+    <string name="onboarding_slide3_feat3_title">ಹೊಂದಿಕೊಳ್ಳುವ Material 3 ಎಂಜಿನ್</string>
+    <string name="onboarding_slide3_feat3_body">ನಿಮ್ಮ Android ವಾಲ್‌ಪೇಪರ್‌ಗೆ ತಕ್ಕಂತೆ ಹೊಂದಿಕೊಳ್ಳುತ್ತದೆ ಅಥವಾ ಸೈಬರ್-ಫಿನ್‌ಟೆಕ್ ಥೀಮ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.</string>
+
+    <string name="onboarding_slide4_badge">ಸೆಟಪ್ ಪೂರ್ಣಗೊಳಿಸಿ</string>
+    <string name="onboarding_slide4_title">ನಿಮ್ಮದನ್ನಾಗಿ ಮಾಡಿಕೊಳ್ಳಿ.</string>
+    <string name="onboarding_slide4_subtitle">ನಿಮ್ಮ ಪ್ರೊಫೈಲ್, ಕರೆನ್ಸಿ ಮತ್ತು Material 3 ಥೀಮ್ ಅನ್ನು ಹೊಂದಿಸಿ. ನೀವು ಇವನ್ನು ನಂತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಬದಲಾಯಿಸಬಹುದು.</string>
+    <string name="onboarding_name_label">ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="onboarding_currency_label">ಮುಖ್ಯ ಕರೆನ್ಸಿ</string>
+    <string name="theme_appearance_label">ಥೀಮ್ ನೋಟ</string>
+    <string name="dynamic_color_title">Material You ಡೈನಾಮಿಕ್ ಬಣ್ಣ</string>
+    <string name="dynamic_color_subtitle_short">ಸಿಸ್ಟಮ್ ವಾಲ್‌ಪೇಪರ್‌ಗೆ ಹೊಂದಿಸಿ (ಆಫ್ = ಸೈಬರ್-ಫಿನ್‌ಟೆಕ್)</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_default">ಸ್ವಾಗತ!</string>
+    <string name="welcome_user">ಮತ್ತೆ ಸ್ವಾಗತ, %1$s</string>
+    <string name="total_net_balance">ಒಟ್ಟು ನಿವ್ವಳ ಬಾಕಿ</string>
+    <string name="label_income">ಆದಾಯ</string>
+    <string name="label_expense">ಖರ್ಚು</string>
+    <string name="label_transfer">ವರ್ಗಾವಣೆ</string>
+    <string name="label_split_owed">ನಿಮಗೆ ಬರಬೇಕಾದ್ದು</string>
+    <string name="label_you_owe">ನೀವು ಕೊಡಬೇಕಾದ್ದು</string>
+    <string name="quick_split_bill">ಬಿಲ್ ಹಂಚಿ</string>
+    <string name="section_accounts_wallets">ಖಾತೆಗಳು ಮತ್ತು ವ್ಯಾಲೆಟ್‌ಗಳು</string>
+    <string name="new_account">ಹೊಸ ಖಾತೆ</string>
+    <string name="spend_pulse_title">7-ದಿನದ ಖರ್ಚು ಪಲ್ಸ್</string>
+    <string name="projected_month_spend">ತಿಂಗಳ ಅಂದಾಜು ಖರ್ಚು: %1$s</string>
+    <string name="percent_saved">%1$d%% ಉಳಿತಾಯ</string>
+    <string name="section_monthly_budgets">ಮಾಸಿಕ ಬಜೆಟ್‌ಗಳು</string>
+    <string name="section_upcoming_recurring">ಮುಂಬರುವ ಪುನರಾವರ್ತಿತ</string>
+    <string name="section_recent_activity">ಇತ್ತೀಚಿನ ಚಟುವಟಿಕೆ</string>
+    <string name="empty_recent_transactions">ಇನ್ನೂ ಯಾವುದೇ ವಹಿವಾಟುಗಳಿಲ್ಲ. ಮೊದಲ ನಮೂದು ದಾಖಲಿಸಲು ಮೇಲಿನ ಖರ್ಚು ಅಥವಾ ಆದಾಯವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="add_account_title">ಹಣಕಾಸು ಖಾತೆ ಸೇರಿಸಿ</string>
+    <string name="account_name_hint">ಖಾತೆಯ ಹೆಸರು (ಉದಾ. ಸಫೈರ್ ಕಾರ್ಡ್)</string>
+    <string name="starting_balance_hint">ಪ್ರಾರಂಭಿಕ ಬಾಕಿ</string>
+    <string name="last_four_hint">ಕೊನೆಯ 4</string>
+    <string name="account_type_label">ಖಾತೆ ಪ್ರಕಾರ</string>
+    <string name="save_account">ಖಾತೆ ಉಳಿಸಿ</string>
+    <string name="default_main_wallet">ಮುಖ್ಯ ವ್ಯಾಲೆಟ್</string>
+
+    <!-- Charts -->
+    <string name="chart_no_7day_activity">ಕಳೆದ 7 ದಿನಗಳಲ್ಲಿ ಯಾವುದೇ ಚಟುವಟಿಕೆ ಇಲ್ಲ</string>
+    <string name="chart_no_expense_data">ಈ ಅವಧಿಗೆ ಖರ್ಚು ಡೇಟಾ ಇಲ್ಲ</string>
+    <string name="chart_total_spend">ಒಟ್ಟು ಖರ್ಚು</string>
+
+    <!-- Transactions & Add/Edit Sheet -->
+    <string name="activity_ledger_header">ಚಟುವಟಿಕೆ ಲೆಡ್ಜರ್</string>
+    <string name="transactions_title">ವಹಿವಾಟುಗಳು</string>
+    <string name="search_transactions_hint">ವ್ಯಾಪಾರಿ, ಶೀರ್ಷಿಕೆ, ಟ್ಯಾಗ್ ಅಥವಾ ಟಿಪ್ಪಣಿ ಹುಡುಕಿ…</string>
+    <string name="entries_count">%1$d ನಮೂದುಗಳು</string>
+    <string name="filtered_summary">ಫಿಲ್ಟರ್ ಮಾಡಿದ ಸಾರಾಂಶ</string>
+    <string name="summary_in">ಒಳಬರುವ</string>
+    <string name="summary_out">ಹೊರಹೋಗುವ</string>
+    <string name="empty_filtered_transactions">ಹೊಂದಾಣಿಕೆಯ ವಹಿವಾಟುಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ಫಿಲ್ಟರ್ ತೆರವುಗೊಳಿಸಿ ಅಥವಾ ಸೇರಿಸಲು + ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="deleted_transaction_msg">\"%1$s\" ಅಳಿಸಲಾಗಿದೆ</string>
+    <string name="record_transaction_title">ವಹಿವಾಟು ದಾಖಲಿಸಿ</string>
+    <string name="edit_transaction_title">ವಹಿವಾಟು ಸಂಪಾದಿಸಿ</string>
+    <string name="amount_with_currency">ಮೊತ್ತ (%1$s)</string>
+    <string name="transaction_title_hint">ಶೀರ್ಷಿಕೆ (ಉದಾ. ದಿನಸಿ, ಕ್ಯಾಬ್, ಸಂಬಳ)</string>
+    <string name="category_label">ವರ್ಗ</string>
+    <string name="from_account_label">ಯಾವ ಖಾತೆಯಿಂದ</string>
+    <string name="account_label">ಖಾತೆ</string>
+    <string name="to_account_label">ಯಾವ ಖಾತೆಗೆ</string>
+    <string name="auto_wallet_notice">ಈ ನಮೂದಿಗಾಗಿ ಸ್ವಯಂಚಾಲಿತವಾಗಿ \"ಮುಖ್ಯ ವ್ಯಾಲೆಟ್\" ಖಾತೆಯನ್ನು ರಚಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="payment_method_label">ಪಾವತಿ ವಿಧಾನ</string>
+    <string name="merchant_label">ವ್ಯಾಪಾರಿ</string>
+    <string name="tags_label">ಟ್ಯಾಗ್‌ಗಳು (ಅಲ್ಪವಿರಾಮ)</string>
+    <string name="notes_optional_label">ಟಿಪ್ಪಣಿಗಳು (ಐಚ್ಛಿಕ)</string>
+    <string name="recurring_transaction_title">ಪುನರಾವರ್ತಿತ ವಹಿವಾಟು</string>
+    <string name="recurring_transaction_subtitle">ಇದನ್ನು ನಿಮ್ಮ ಪುನರಾವರ್ತಿತ ಪಟ್ಟಿಯಲ್ಲಿ ಗುರುತಿಸಿ</string>
+    <string name="split_with_group_prompt">ಸ್ಪ್ಲಿಟ್‌ವೈಸ್ ಗುಂಪಿನೊಂದಿಗೆ ಸಮನಾಗಿ ಹಂಚಬೇಕೇ?</string>
+    <string name="personal_only_chip">ವೈಯಕ್ತಿಕ ಮಾತ್ರ</string>
+    <string name="save_transaction">ವಹಿವಾಟು ಉಳಿಸಿ</string>
+    <string name="update_transaction">ವಹಿವಾಟು ನವೀಕರಿಸಿ</string>
+
+    <!-- Analytics -->
+    <string name="analytics_header">ಹಣಕಾಸು ಟೆಲಿಮೆಟ್ರಿ</string>
+    <string name="analytics_title">ವಿಶ್ಲೇಷಣೆ</string>
+    <string name="export_csv_subject">ಖರ್ಚು ಟ್ರ್ಯಾಕರ್ ಲೆಡ್ಜರ್ ರಫ್ತು</string>
+    <string name="export_csv_chooser">CSV ಲೆಡ್ಜರ್ ರಫ್ತು ಮಾಡಿ</string>
+    <string name="cd_export_csv">CSV ರಫ್ತು ಮಾಡಿ</string>
+    <string name="csv_button">CSV</string>
+    <string name="net_cash_flow">ನಿವ್ವಳ ನಗದು ಹರಿವು</string>
+    <string name="savings_rate_value">ಉಳಿತಾಯ ದರ: %1$s%%</string>
+    <string name="daily_burn_rate">ದೈನಂದಿನ ಖರ್ಚು ದರ</string>
+    <string name="per_day_suffix">/ದಿನ</string>
+    <string name="projected_short">ಅಂದಾಜು: %1$s</string>
+    <string name="category_breakdown">ವರ್ಗ ವಿಭಜನೆ</string>
+    <string name="category_breakdown_hint">ಖರ್ಚಿನ ಪಾಲನ್ನು ನೋಡಲು ಯಾವುದೇ ಉಂಗುರದ ಭಾಗವನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="spending_velocity_title">7-ದಿನದ ಖರ್ಚು ವೇಗ</string>
+    <string name="payment_channels_title">ಪಾವತಿ ಮಾಧ್ಯಮಗಳು</string>
+
+    <!-- Vault (Budgets, Goals, Subscriptions) -->
+    <string name="vault_header">ಯೋಜನೆ ಮತ್ತು ಪುನರಾವರ್ತಿತ</string>
+    <string name="vault_title">ಹಣಕಾಸು ವಾಲ್ಟ್</string>
+    <string name="vault_tab_budgets">ಬಜೆಟ್‌ಗಳು</string>
+    <string name="vault_tab_goals">ಗುರಿಗಳು</string>
+    <string name="vault_tab_subscriptions">ಚಂದಾದಾರಿಕೆಗಳು</string>
+    <string name="monthly_category_budgets">ಮಾಸಿಕ ವರ್ಗ ಬಜೆಟ್‌ಗಳು</string>
+    <string name="add_budget">ಬಜೆಟ್ ಸೇರಿಸಿ</string>
+    <string name="empty_budgets">ಇನ್ನೂ ಬಜೆಟ್‌ಗಳನ್ನು ಹೊಂದಿಸಿಲ್ಲ. ರಿಯಲ್-ಟೈಮ್ ಖರ್ಚು ಎಚ್ಚರಿಕೆ ಪಡೆಯಲು ವರ್ಗದ ಮಿತಿಗಳನ್ನು ನಿಗದಿಪಡಿಸಿ.</string>
+    <string name="over_by_amount">%1$s ಮೀರಿ ಖರ್ಚಾಗಿದೆ</string>
+    <string name="remaining_left">%1$s ಉಳಿದಿದೆ</string>
+    <string name="cd_delete_budget">ಬಜೆಟ್ ಅಳಿಸಿ</string>
+    <string name="spent_label">ಖರ್ಚು: %1$s</string>
+    <string name="cap_label">ಮಿತಿ: %1$s</string>
+    <string name="savings_targets">ಉಳಿತಾಯ ಗುರಿಗಳು</string>
+    <string name="new_goal">ಹೊಸ ಗುರಿ</string>
+    <string name="empty_goals">ಪ್ರವಾಸಗಳು, ತುರ್ತು ನಿಧಿ ಅಥವಾ ದೊಡ್ಡ ಖರೀದಿಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಲು ಉಳಿತಾಯ ಗುರಿ ರಚಿಸಿ.</string>
+    <string name="target_date_label">ಗುರಿ ದಿನಾಂಕ: %1$s</string>
+    <string name="cd_delete_goal">ಗುರಿ ಅಳಿಸಿ</string>
+    <string name="estimated_monthly_load">ಅಂದಾಜು ಮಾಸಿಕ ಹೊರೆ</string>
+    <string name="subscription_meta">%1$s • %2$s • ಮುಂದಿನದು %3$s</string>
+    <string name="pay_and_log_now">ಪಾವತಿಸಿ ದಾಖಲಿಸಿ</string>
+    <string name="cd_delete_subscription">ಚಂದಾದಾರಿಕೆ ಅಳಿಸಿ</string>
+    <string name="set_monthly_budget">ಮಾಸಿಕ ಬಜೆಟ್ ಹೊಂದಿಸಿ</string>
+    <string name="monthly_limit_label">ಮಾಸಿಕ ಮಿತಿ</string>
+    <string name="save_budget">ಬಜೆಟ್ ಉಳಿಸಿ</string>
+    <string name="create_savings_goal">ಉಳಿತಾಯ ಗುರಿ ರಚಿಸಿ</string>
+    <string name="goal_name_hint">ಗುರಿಯ ಹೆಸರು (ಉದಾ. ಯುರೋಪ್ ಪ್ರವಾಸ)</string>
+    <string name="target_amount_label">ಗುರಿ ಮೊತ್ತ</string>
+    <string name="initial_saved_label">ಆರಂಭಿಕ ಉಳಿತಾಯ ಮೊತ್ತ</string>
+    <string name="save_goal">ಗುರಿ ಉಳಿಸಿ</string>
+    <string name="add_subscription">ಚಂದಾದಾರಿಕೆ ಸೇರಿಸಿ</string>
+    <string name="service_name_hint">ಸೇವೆಯ ಹೆಸರು (ಉದಾ. Netflix, iCloud)</string>
+    <string name="amount_label">ಮೊತ್ತ</string>
+    <string name="save_subscription">ಚಂದಾದಾರಿಕೆ ಉಳಿಸಿ</string>
+
+    <!-- Splitwise -->
+    <string name="splitwise_header">ಹಂಚಿದ ಖರ್ಚುಗಳು</string>
+    <string name="splitwise_title">ಸ್ಪ್ಲಿಟ್‌ವೈಸ್ ಹಬ್</string>
+    <string name="new_group">ಹೊಸ ಗುಂಪು</string>
+    <string name="overall_net_split">ಒಟ್ಟು ನಿವ್ವಳ ಹಂಚಿಕೆ ಸ್ಥಿತಿ</string>
+    <string name="you_are_owed_amount">ನಿಮಗೆ %1$s ಬರಬೇಕಾಗಿದೆ</string>
+    <string name="you_owe_amount">ನೀವು %1$s ಕೊಡಬೇಕು</string>
+    <string name="all_groups_settled">ಎಲ್ಲಾ ಗುಂಪುಗಳ ಲೆಕ್ಕ ತೀರಿದೆ</string>
+    <string name="owed_to_you">ನಿಮಗೆ ಬರಬೇಕಾದ್ದು</string>
+    <string name="you_owe_lower">ನೀವು ಕೊಡಬೇಕಾದ್ದು</string>
+    <string name="your_groups_count">ನಿಮ್ಮ ಗುಂಪುಗಳು (%1$d)</string>
+    <string name="empty_split_groups">ಇನ್ನೂ ಹಂಚಿಕೆ ಗುಂಪುಗಳಿಲ್ಲ. ಪ್ರವಾಸ, ರೂಮ್‌ಮೇಟ್‌ಗಳು ಅಥವಾ ಊಟಕ್ಕಾಗಿ ಗುಂಪು ರಚಿಸಿ.</string>
+    <string name="group_meta">%1$d ಸದಸ್ಯರು • ಒಟ್ಟು %2$s</string>
+    <string name="settled_label">ತೀರಿದೆ</string>
+    <string name="owed_to_you_lower">ನಿಮಗೆ ಬರಬೇಕಾದ್ದು</string>
+    <string name="more_debts_suffix"> (+%1$d ಇನ್ನಷ್ಟು)</string>
+    <string name="create_split_group">ಹಂಚಿಕೆ ಗುಂಪು ರಚಿಸಿ</string>
+    <string name="group_name_hint">ಗುಂಪಿನ ಹೆಸರು (ಉದಾ. ಬಾಲಿ ಪ್ರವಾಸ, ಅಪಾರ್ಟ್‌ಮೆಂಟ್)</string>
+    <string name="description_optional_label">ವಿವರಣೆ (ಐಚ್ಛಿಕ)</string>
+    <string name="group_type_label">ಗುಂಪಿನ ಪ್ರಕಾರ</string>
+    <string name="members_hint">ಸದಸ್ಯರು (ಅಲ್ಪವಿರಾಮದಿಂದ ಬೇರ್ಪಡಿಸಿ, ನೀವು ಸೇರಿದ್ದೀರಿ)</string>
+    <string name="members_placeholder">ಉದಾ. ಮಾಯಾ, ಲಿಯಾಮ್, ಜಾರಾ</string>
+    <string name="create_group_count">ಗುಂಪು ರಚಿಸಿ (%1$d ಸದಸ್ಯರು)</string>
+    <string name="default_group_title">ಗುಂಪು</string>
+    <string name="cd_back">ಹಿಂದಕ್ಕೆ</string>
+    <string name="cd_add_member">ಸದಸ್ಯರನ್ನು ಸೇರಿಸಿ</string>
+    <string name="cd_delete_group">ಗುಂಪನ್ನು ಅಳಿಸಿ</string>
+    <string name="cd_add_split_expense">ಹಂಚಿಕೆ ಖರ್ಚು ಸೇರಿಸಿ</string>
+    <string name="loading_group">ಗುಂಪು ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="total_group_spend">ಒಟ್ಟು ಗುಂಪಿನ ಖರ್ಚು: %1$s</string>
+    <string name="all_settled_up">ಎಲ್ಲಾ ಲೆಕ್ಕ ತೀರಿದೆ!</string>
+    <string name="action_settle">ತೀರಿಸಿ</string>
+    <string name="tab_expenses_count">ಖರ್ಚುಗಳು (%1$d)</string>
+    <string name="tab_balances_debts">ಬಾಕಿಗಳು ಮತ್ತು ಸಾಲಗಳು</string>
+    <string name="empty_group_expenses">ಈ ಗುಂಪಿನಲ್ಲಿ ಇನ್ನೂ ಖರ್ಚುಗಳಿಲ್ಲ. ಮೊದಲ ಬಿಲ್ ಹಂಚಲು + ಟ್ಯಾಪ್ ಮಾಡಿ!</string>
+    <string name="simplified_debts_title">ಸರಳೀಕೃತ ಬಾಕಿ (ಕನಿಷ್ಠ ವರ್ಗಾವಣೆಗಳು)</string>
+    <string name="group_completely_settled">ಈ ಗುಂಪಿನಲ್ಲಿ ಪ್ರತಿಯೊಬ್ಬರ ಲೆಕ್ಕ ಸಂಪೂರ್ಣವಾಗಿ ತೀರಿದೆ!</string>
+    <string name="cd_owes">ಕೊಡಬೇಕು</string>
+    <string name="member_net_balances">ಸದಸ್ಯರ ನಿವ್ವಳ ಬಾಕಿಗಳು</string>
+    <string name="add_group_member_title">ಗುಂಪಿನ ಸದಸ್ಯರನ್ನು ಸೇರಿಸಿ</string>
+    <string name="friend_name_hint">ಸ್ನೇಹಿತರ ಹೆಸರು</string>
+    <string name="delete_group_confirm_title">%1$s ಅಳಿಸಬೇಕೇ?</string>
+    <string name="delete_group_confirm_body">ಇದು ಎಲ್ಲಾ ಗುಂಪಿನ ಖರ್ಚುಗಳು ಮತ್ತು ಬಾಕಿಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುತ್ತದೆ.</string>
+    <string name="someone_fallback">ಯಾರೋ</string>
+    <string name="member_fallback">ಸದಸ್ಯ</string>
+    <string name="payer_paid_receiver">%1$s ಅವರು %2$s ಅವರಿಗೆ ಪಾವತಿಸಿದರು</string>
+    <string name="settlement_timestamp">ತೀರುವಳಿ • %1$s</string>
+    <string name="payer_paid_amount_split">%1$s ಅವರು %2$s ಪಾವತಿಸಿದರು (%3$s) • %4$s</string>
+    <string name="you_lent">ನೀವು ಸಾಲ ನೀಡಿದಿರಿ</string>
+    <string name="you_borrowed">ನೀವು ಸಾಲ ಪಡೆದಿರಿ</string>
+    <string name="cd_delete_expense">ಖರ್ಚು ಅಳಿಸಿ</string>
+    <string name="add_split_expense">ಹಂಚಿಕೆ ಖರ್ಚು ಸೇರಿಸಿ</string>
+    <string name="split_description_hint">ವಿವರಣೆ (ಉದಾ. ಊಟ, ಕ್ಯಾಬ್, ಹೋಟೆಲ್)</string>
+    <string name="total_amount_currency">ಒಟ್ಟು ಮೊತ್ತ (%1$s)</string>
+    <string name="paid_by_label">ಪಾವತಿಸಿದವರು</string>
+    <string name="split_method_label">ಹಂಚಿಕೆ ವಿಧಾನ</string>
+    <string name="log_in_personal_tracker">ವೈಯಕ್ತಿಕ ಟ್ರ್ಯಾಕರ್‌ನಲ್ಲಿ ದಾಖಲಿಸಿ</string>
+    <string name="sync_share_subtitle">ನಿಮ್ಮ ಪಾಲು/ಪಾವತಿಯನ್ನು ವೈಯಕ್ತಿಕ ಖಾತೆಗೆ ಸಿಂಕ್ ಮಾಡಿ</string>
+    <string name="save_split_expense">ಹಂಚಿಕೆ ಖರ್ಚು ಉಳಿಸಿ</string>
+    <string name="settle_up_title">ಬಾಕಿ ತೀರಿಸಿ</string>
+    <string name="payer_who_paid">ಪಾವತಿದಾರ (ಯಾರು ನೀಡಿದರು)</string>
+    <string name="recipient_who_received">ಸ್ವೀಕರಿಸಿದವರು (ಯಾರಿಗೆ ಸಿಕ್ಕಿತು)</string>
+    <string name="settlement_amount_currency">ತೀರುವಳಿ ಮೊತ್ತ (%1$s)</string>
+    <string name="note_label">ಟಿಪ್ಪಣಿ</string>
+    <string name="default_settlement_note">ಖರ್ಚು ಟ್ರ್ಯಾಕರ್ ಮೂಲಕ ತೀರಿಸಲಾಗಿದೆ</string>
+    <string name="also_log_personal">ವೈಯಕ್ತಿಕ ಖಾತೆಯಲ್ಲೂ ದಾಖಲಿಸಿ</string>
+    <string name="record_settlement">ತೀರುವಳಿ ದಾಖಲಿಸಿ</string>
+    <string name="member_you">ನೀವು</string>
+    <string name="friend_fallback">ಸ್ನೇಹಿತ</string>
+    <string name="split_title_suffix">%1$s (ಹಂಚಿಕೆ)</string>
+    <string name="split_sync_note">ಸ್ಪ್ಲಿಟ್‌ವೈಸ್ ಗುಂಪಿನಿಂದ ಸಿಂಕ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="settled_up_note">ಲೆಕ್ಕ ತೀರಿದೆ</string>
+    <string name="paid_friend_splitwise">%1$s ಗೆ ಪಾವತಿಸಲಾಗಿದೆ (ಸ್ಪ್ಲಿಟ್‌ವೈಸ್)</string>
+    <string name="received_from_friend">%1$s ಅವರಿಂದ ಸ್ವೀಕರಿಸಲಾಗಿದೆ</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ಆದ್ಯತೆಗಳು ಮತ್ತು Material ಥೀಮ್</string>
+    <string name="display_name_label">ಪ್ರದರ್ಶನ ಹೆಸರು</string>
+    <string name="monthly_income_target_label">ಮಾಸಿಕ ಆದಾಯ ಗುರಿ (%1$s)</string>
+    <string name="apply_profile">ಪ್ರೊಫೈಲ್ ಅನ್ವಯಿಸಿ</string>
+    <string name="currency_label">ಕರೆನ್ಸಿ</string>
+    <string name="dynamic_color_subtitle_long">ನಿಮ್ಮ ವಾಲ್‌ಪೇಪರ್‌ನಿಂದ UI ಬಣ್ಣಗಳನ್ನು ಹೊಂದಿಸಿ (ಆಫ್ = ಸೈಬರ್-ಫಿನ್‌ಟೆಕ್ ಪ್ಯಾಲೆಟ್)</string>
+    <string name="replay_onboarding">ಸ್ವಾಗತ ಪರಿಚಯವನ್ನು ಮತ್ತೆ ನೋಡಿ</string>
+    <string name="clear_all_data">ಎಲ್ಲಾ ಡೇಟಾ ತೆರವುಗೊಳಿಸಿ</string>
+
+    <!-- Split Validation Errors -->
+    <string name="split_err_amount_positive">ಮೊತ್ತವು ಶೂನ್ಯಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬೇಕು.</string>
+    <string name="split_err_select_member">ಹಂಚಲು ಕನಿಷ್ಠ ಒಬ್ಬ ಸದಸ್ಯರನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="split_err_exact_mismatch">ನಿಖರ ಮೊತ್ತಗಳು ಒಟ್ಟು ಮೊತ್ತಕ್ಕಿಂತ %1$s ವ್ಯತ್ಯಾಸ ಹೊಂದಿವೆ</string>
+    <string name="split_err_percent_sum">ಶೇಕಡಾವಾರು ಮೊತ್ತ 100%% ಆಗಿರಬೇಕು (ಪ್ರಸ್ತುತ %1$s%%)</string>
+    <string name="split_err_shares_positive">ಒಟ್ಟು ಷೇರುಗಳು 0 ಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬೇಕು.</string>
+
+    <!-- Enums: Categories -->
+    <string name="cat_food">ಆಹಾರ ಮತ್ತು ಡೈನಿಂಗ್</string>
+    <string name="cat_groceries">ದಿನಸಿ</string>
+    <string name="cat_transport">ಸಾರಿಗೆ</string>
+    <string name="cat_shopping">ಶಾಪಿಂಗ್</string>
+    <string name="cat_housing">ವಸತಿ ಮತ್ತು ಬಾಡಿಗೆ</string>
+    <string name="cat_utilities">ಯುಟಿಲಿಟಿ ಬಿಲ್‌ಗಳು</string>
+    <string name="cat_entertainment">ಮನರಂಜನೆ</string>
+    <string name="cat_health">ಆರೋಗ್ಯ ಮತ್ತು ಫಿಟ್‌ನೆಸ್</string>
+    <string name="cat_travel">ಪ್ರಯಾಣ</string>
+    <string name="cat_subscriptions">ಚಂದಾದಾರಿಕೆಗಳು</string>
+    <string name="cat_education">ಶಿಕ್ಷಣ</string>
+    <string name="cat_salary">ಸಂಬಳ</string>
+    <string name="cat_freelance">ಫ್ರೀಲ್ಯಾನ್ಸ್</string>
+    <string name="cat_investment">ಹೂಡಿಕೆಗಳು</string>
+    <string name="cat_other">ಇತರೆ</string>
+
+    <!-- Enums: Payment Methods -->
+    <string name="pm_card">ಕಾರ್ಡ್</string>
+    <string name="pm_upi">UPI / ತಕ್ಷಣ</string>
+    <string name="pm_cash">ನಗದು</string>
+    <string name="pm_bank_transfer">ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆ</string>
+    <string name="pm_wallet">ಡಿಜಿಟಲ್ ವ್ಯಾಲೆಟ್</string>
+    <string name="pm_crypto">ಕ್ರಿಪ್ಟೋ</string>
+
+    <!-- Enums: Recurrence -->
+    <string name="rec_weekly">ವಾರಕ್ಕೊಮ್ಮೆ</string>
+    <string name="rec_monthly">ತಿಂಗಳಿಗೊಮ್ಮೆ</string>
+    <string name="rec_yearly">ವರ್ಷಕ್ಕೊಮ್ಮೆ</string>
+
+    <!-- Enums: Account Types -->
+    <string name="acc_checking">ಚೆಕಿಂಗ್</string>
+    <string name="acc_savings">ಉಳಿತಾಯ</string>
+    <string name="acc_credit_card">ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್</string>
+    <string name="acc_cash">ನಗದು</string>
+    <string name="acc_wallet">ಡಿಜಿಟಲ್ ವ್ಯಾಲೆಟ್</string>
+    <string name="acc_investment">ಹೂಡಿಕೆ</string>
+
+    <!-- Enums: Transaction Types -->
+    <string name="tx_type_expense">ಖರ್ಚು</string>
+    <string name="tx_type_income">ಆದಾಯ</string>
+    <string name="tx_type_transfer">ವರ್ಗಾವಣೆ</string>
+
+    <!-- Enums: Group Types -->
+    <string name="grp_home">ಮನೆ</string>
+    <string name="grp_trip">ಪ್ರವಾಸ</string>
+    <string name="grp_couple">ದಂಪತಿ</string>
+    <string name="grp_work">ಕೆಲಸ</string>
+    <string name="grp_friends">ಸ್ನೇಹಿತರು</string>
+    <string name="grp_other">ಇತರೆ</string>
+
+    <!-- Enums: Split Types -->
+    <string name="split_equal">ಸಮನಾಗಿ</string>
+    <string name="split_exact">ನಿಖರ</string>
+    <string name="split_percentage">ಶೇಕಡಾ</string>
+    <string name="split_shares">ಪಾಲುಗಳು</string>
+
+    <!-- Enums: Analytics Period -->
+    <string name="period_this_month">ಈ ತಿಂಗಳು</string>
+    <string name="period_last_month">ಕಳೆದ ತಿಂಗಳು</string>
+    <string name="period_last_30_days">ಕಳೆದ 30 ದಿನಗಳು</string>
+
+    <!-- Enums: Theme Mode -->
+    <string name="theme_system">ಸಿಸ್ಟಮ್</string>
+    <string name="theme_dark">ಡಾರ್ಕ್</string>
+    <string name="theme_light">ಲೈಟ್</string>
+</resources>
