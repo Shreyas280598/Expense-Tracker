@@ -1,0 +1,349 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+
+    <!-- Brand & Navigation -->
+    <string name="brand_quantum_ledger">QUANTUM LEDGER</string>
+    <string name="splash_tagline">EXPENSE TRACKER  •  SPLITWISE ENGINE</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_splitwise">Splitwise</string>
+    <string name="nav_vault">Vault</string>
+
+    <!-- Common Actions & Labels -->
+    <string name="action_add">Add</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_back">Back</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_create">Create</string>
+    <string name="action_manage">Manage</string>
+    <string name="action_see_all">See All</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_search">Search</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_add_transaction">Add Transaction</string>
+    <string name="cd_recurring">Recurring</string>
+    <string name="cd_budget_alert">Budget Alert</string>
+    <string name="label_all">All</string>
+    <string name="label_iq">IQ</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_launch">Launch Expense Tracker</string>
+    <string name="onboarding_slide1_badge">REAL-TIME TELEMETRY</string>
+    <string name="onboarding_slide1_title">Every Account.\nZero Blind Spots.</string>
+    <string name="onboarding_slide1_subtitle">Track checking, cards, cash, and wallets in one Room-backed ledger with burn-rate forecasts and Financial IQ.</string>
+    <string name="onboarding_slide1_card_label">Projected Month-End</string>
+    <string name="onboarding_slide1_card_status" formatted="false">60.6% Savings Rate • Burn Optimal</string>
+    <string name="onboarding_slide1_feat1_title">Interactive Donut &amp; Pulse Charts</string>
+    <string name="onboarding_slide1_feat1_body">Tap spending rings, filter by merchant or tag, and export CSV reports anytime.</string>
+    <string name="onboarding_slide1_feat2_title">Instant Account Transfers</string>
+    <string name="onboarding_slide1_feat2_body">Balances stay automatically synchronized across Checking, Credit Cards, and Savings.</string>
+
+    <string name="onboarding_slide2_badge">SPLITWISE BUILT-IN</string>
+    <string name="onboarding_slide2_title">Split Bills 4 Ways.\nSimplify Every Debt.</string>
+    <string name="onboarding_slide2_subtitle">No second app needed. Split expenses with friends, roommates, or travel crews and settle in minimum transfers.</string>
+    <string name="onboarding_slide2_sample_group">Kyoto Cyber Escape</string>
+    <string name="onboarding_slide2_sample_meta">4 members • Debt Simplifier Active</string>
+    <string name="onboarding_slide2_sample_pair">Maya → You</string>
+    <string name="onboarding_slide2_feat1_title">One-Tap Settle &amp; Sync</string>
+    <string name="onboarding_slide2_feat1_body">Settle up inside a group and optionally mirror your payment to your personal ledger.</string>
+
+    <string name="onboarding_slide3_badge">FINANCIAL VAULT</string>
+    <string name="onboarding_slide3_title">Smart Budgets,\nGoals &amp; Recurring.</string>
+    <string name="onboarding_slide3_subtitle">Stay ahead of overspending with category caps, automated goal boosts, and subscription tracking.</string>
+    <string name="onboarding_slide3_sample_budget">Food &amp; Dining Cap</string>
+    <string name="onboarding_slide3_sample_goal">Tokyo Neo-Trip Goal</string>
+    <string name="onboarding_slide3_feat1_title">Threshold Burn Alerts</string>
+    <string name="onboarding_slide3_feat1_body">Visual warnings trigger automatically before you cross monthly category limits.</string>
+    <string name="onboarding_slide3_feat2_title">1-Tap Subscription Logging</string>
+    <string name="onboarding_slide3_feat2_body">Track weekly, monthly, and yearly bills and log payments in a single tap.</string>
+    <string name="onboarding_slide3_feat3_title">Adaptive Material 3 Engine</string>
+    <string name="onboarding_slide3_feat3_body">Adapts dynamically to your Android wallpaper or runs in Cyber-FinTech Obsidian.</string>
+
+    <string name="onboarding_slide4_badge">FINALIZE SETUP</string>
+    <string name="onboarding_slide4_title">Make It Yours.</string>
+    <string name="onboarding_slide4_subtitle">Customize your profile, currency, and Material 3 theme. You can change any of these later in Settings.</string>
+    <string name="onboarding_name_label">Your Name</string>
+    <string name="onboarding_currency_label">Primary Currency</string>
+    <string name="theme_appearance_label">Theme Appearance</string>
+    <string name="dynamic_color_title">Material You Dynamic Color</string>
+    <string name="dynamic_color_subtitle_short">Match system wallpaper (off = Cyber-FinTech)</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_default">Welcome!</string>
+    <string name="welcome_user">Welcome back, %1$s</string>
+    <string name="total_net_balance">Total Net Balance</string>
+    <string name="label_income">Income</string>
+    <string name="label_expense">Expense</string>
+    <string name="label_transfer">Transfer</string>
+    <string name="label_split_owed">Split Owed</string>
+    <string name="label_you_owe">You Owe</string>
+    <string name="quick_split_bill">Split Bill</string>
+    <string name="section_accounts_wallets">Accounts &amp; Wallets</string>
+    <string name="new_account">New Account</string>
+    <string name="spend_pulse_title">7-Day Spend Pulse</string>
+    <string name="projected_month_spend">Projected month spend: %1$s</string>
+    <string name="percent_saved">%1$d%% Saved</string>
+    <string name="section_monthly_budgets">Monthly Budgets</string>
+    <string name="section_upcoming_recurring">Upcoming Recurring</string>
+    <string name="section_recent_activity">Recent Activity</string>
+    <string name="empty_recent_transactions">No transactions yet. Tap Expense or Income above to record your first entry.</string>
+    <string name="add_account_title">Add Financial Account</string>
+    <string name="account_name_hint">Account Name (e.g. Sapphire Card)</string>
+    <string name="starting_balance_hint">Starting Balance</string>
+    <string name="last_four_hint">Last 4</string>
+    <string name="account_type_label">Account Type</string>
+    <string name="save_account">Save Account</string>
+    <string name="default_main_wallet">Main Wallet</string>
+
+    <!-- Charts -->
+    <string name="chart_no_7day_activity">No activity in the last 7 days</string>
+    <string name="chart_no_expense_data">No expense data for this period</string>
+    <string name="chart_total_spend">Total Spend</string>
+
+    <!-- Transactions & Add/Edit Sheet -->
+    <string name="activity_ledger_header">ACTIVITY LEDGER</string>
+    <string name="transactions_title">Transactions</string>
+    <string name="search_transactions_hint">Search merchant, title, tag, or note…</string>
+    <string name="entries_count">%1$d entries</string>
+    <string name="filtered_summary">Filtered Summary</string>
+    <string name="summary_in">In</string>
+    <string name="summary_out">Out</string>
+    <string name="empty_filtered_transactions">No matching transactions found. Try clearing your filters or tapping + to add one.</string>
+    <string name="deleted_transaction_msg">Deleted \"%1$s\"</string>
+    <string name="record_transaction_title">Record Transaction</string>
+    <string name="edit_transaction_title">Edit Transaction</string>
+    <string name="amount_with_currency">Amount (%1$s)</string>
+    <string name="transaction_title_hint">Title (e.g. Trader Joe\'s, Uber, Salary)</string>
+    <string name="category_label">Category</string>
+    <string name="from_account_label">From Account</string>
+    <string name="account_label">Account</string>
+    <string name="to_account_label">To Account</string>
+    <string name="auto_wallet_notice">A \"Main Wallet\" account will be created automatically for this entry.</string>
+    <string name="payment_method_label">Payment Method</string>
+    <string name="merchant_label">Merchant</string>
+    <string name="tags_label">Tags (comma)</string>
+    <string name="notes_optional_label">Notes (optional)</string>
+    <string name="recurring_transaction_title">Recurring Transaction</string>
+    <string name="recurring_transaction_subtitle">Flag this in your recurring schedule</string>
+    <string name="split_with_group_prompt">Split evenly with a Splitwise Group?</string>
+    <string name="personal_only_chip">Personal Only</string>
+    <string name="save_transaction">Save Transaction</string>
+    <string name="update_transaction">Update Transaction</string>
+
+    <!-- Analytics -->
+    <string name="analytics_header">FINANCIAL TELEMETRY</string>
+    <string name="analytics_title">Analytics</string>
+    <string name="export_csv_subject">Expense Tracker Ledger Export</string>
+    <string name="export_csv_chooser">Export CSV Ledger</string>
+    <string name="cd_export_csv">Export CSV</string>
+    <string name="csv_button">CSV</string>
+    <string name="net_cash_flow">Net Cash Flow</string>
+    <string name="savings_rate_value">Savings Rate: %1$s%%</string>
+    <string name="daily_burn_rate">Daily Burn Rate</string>
+    <string name="per_day_suffix">/d</string>
+    <string name="projected_short">Proj: %1$s</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    <string name="category_breakdown_hint">Tap any ring segment to inspect spend share</string>
+    <string name="spending_velocity_title">7-Day Spending Velocity</string>
+    <string name="payment_channels_title">Payment Channels</string>
+
+    <!-- Vault (Budgets, Goals, Subscriptions) -->
+    <string name="vault_header">PLANNING &amp; RECURRING</string>
+    <string name="vault_title">Financial Vault</string>
+    <string name="vault_tab_budgets">Budgets</string>
+    <string name="vault_tab_goals">Goals</string>
+    <string name="vault_tab_subscriptions">Subscriptions</string>
+    <string name="monthly_category_budgets">Monthly Category Budgets</string>
+    <string name="add_budget">Add Budget</string>
+    <string name="empty_budgets">No budgets configured yet. Set category caps to get real-time burn alerts.</string>
+    <string name="over_by_amount">Over by %1$s</string>
+    <string name="remaining_left">%1$s left</string>
+    <string name="cd_delete_budget">Delete budget</string>
+    <string name="spent_label">Spent: %1$s</string>
+    <string name="cap_label">Cap: %1$s</string>
+    <string name="savings_targets">Savings Targets</string>
+    <string name="new_goal">New Goal</string>
+    <string name="empty_goals">Create a savings goal to track trips, emergency reserves, or big purchases.</string>
+    <string name="target_date_label">Target date: %1$s</string>
+    <string name="cd_delete_goal">Delete goal</string>
+    <string name="estimated_monthly_load">Estimated Monthly Load</string>
+    <string name="subscription_meta">%1$s • %2$s • Next %3$s</string>
+    <string name="pay_and_log_now">Pay &amp; Log Now</string>
+    <string name="cd_delete_subscription">Delete subscription</string>
+    <string name="set_monthly_budget">Set Monthly Budget</string>
+    <string name="monthly_limit_label">Monthly Limit</string>
+    <string name="save_budget">Save Budget</string>
+    <string name="create_savings_goal">Create Savings Goal</string>
+    <string name="goal_name_hint">Goal Name (e.g. Europe Trip)</string>
+    <string name="target_amount_label">Target Amount</string>
+    <string name="initial_saved_label">Initial Saved Amount</string>
+    <string name="save_goal">Save Goal</string>
+    <string name="add_subscription">Add Subscription</string>
+    <string name="service_name_hint">Service Name (e.g. Netflix, iCloud)</string>
+    <string name="amount_label">Amount</string>
+    <string name="save_subscription">Save Subscription</string>
+
+    <!-- Splitwise -->
+    <string name="splitwise_header">SHARED EXPENSES</string>
+    <string name="splitwise_title">Splitwise Hub</string>
+    <string name="new_group">New Group</string>
+    <string name="overall_net_split">Overall Net Split Position</string>
+    <string name="you_are_owed_amount">You are owed %1$s</string>
+    <string name="you_owe_amount">You owe %1$s</string>
+    <string name="all_groups_settled">All groups settled up</string>
+    <string name="owed_to_you">Owed to you</string>
+    <string name="you_owe_lower">You owe</string>
+    <string name="your_groups_count">Your Groups (%1$d)</string>
+    <string name="empty_split_groups">No split groups yet. Create a group for trips, roommates, dinners, or projects.</string>
+    <string name="group_meta">%1$d members • Total %2$s</string>
+    <string name="settled_label">Settled</string>
+    <string name="owed_to_you_lower">owed to you</string>
+    <string name="more_debts_suffix"> (+%1$d more)</string>
+    <string name="create_split_group">Create Split Group</string>
+    <string name="group_name_hint">Group Name (e.g. Bali Trip, Apartment)</string>
+    <string name="description_optional_label">Description (optional)</string>
+    <string name="group_type_label">Group Type</string>
+    <string name="members_hint">Members (comma-separated, You are included)</string>
+    <string name="members_placeholder">e.g. Maya, Liam, Zara</string>
+    <string name="create_group_count">Create Group (%1$d members)</string>
+    <string name="default_group_title">Group</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_add_member">Add Member</string>
+    <string name="cd_delete_group">Delete Group</string>
+    <string name="cd_add_split_expense">Add Split Expense</string>
+    <string name="loading_group">Loading group…</string>
+    <string name="total_group_spend">Total Group Spend: %1$s</string>
+    <string name="all_settled_up">All settled up!</string>
+    <string name="action_settle">Settle</string>
+    <string name="tab_expenses_count">Expenses (%1$d)</string>
+    <string name="tab_balances_debts">Balances &amp; Debts</string>
+    <string name="empty_group_expenses">No expenses in this group yet. Tap + to split your first bill!</string>
+    <string name="simplified_debts_title">Simplified Debts (Min Transfers)</string>
+    <string name="group_completely_settled">Everyone in this group is completely settled up!</string>
+    <string name="cd_owes">owes</string>
+    <string name="member_net_balances">Member Net Balances</string>
+    <string name="add_group_member_title">Add Group Member</string>
+    <string name="friend_name_hint">Friend\'s Name</string>
+    <string name="delete_group_confirm_title">Delete %1$s?</string>
+    <string name="delete_group_confirm_body">This deletes all group expenses and balances permanently.</string>
+    <string name="someone_fallback">Someone</string>
+    <string name="member_fallback">Member</string>
+    <string name="payer_paid_receiver">%1$s paid %2$s</string>
+    <string name="settlement_timestamp">Settlement • %1$s</string>
+    <string name="payer_paid_amount_split">%1$s paid %2$s (%3$s) • %4$s</string>
+    <string name="you_lent">you lent</string>
+    <string name="you_borrowed">you borrowed</string>
+    <string name="cd_delete_expense">Delete expense</string>
+    <string name="add_split_expense">Add Split Expense</string>
+    <string name="split_description_hint">Description (e.g. Dinner, Cab, Hotel)</string>
+    <string name="total_amount_currency">Total Amount (%1$s)</string>
+    <string name="paid_by_label">Paid By</string>
+    <string name="split_method_label">Split Method</string>
+    <string name="log_in_personal_tracker">Log in Personal Tracker</string>
+    <string name="sync_share_subtitle">Sync your share/payment to your account ledger</string>
+    <string name="save_split_expense">Save Split Expense</string>
+    <string name="settle_up_title">Settle Up</string>
+    <string name="payer_who_paid">Payer (Who paid)</string>
+    <string name="recipient_who_received">Recipient (Who received)</string>
+    <string name="settlement_amount_currency">Settlement Amount (%1$s)</string>
+    <string name="note_label">Note</string>
+    <string name="default_settlement_note">Settled via Expense Tracker</string>
+    <string name="also_log_personal">Also log in Personal Account</string>
+    <string name="record_settlement">Record Settlement</string>
+    <string name="member_you">You</string>
+    <string name="friend_fallback">Friend</string>
+    <string name="split_title_suffix">%1$s (Split)</string>
+    <string name="split_sync_note">Synced from Splitwise group</string>
+    <string name="settled_up_note">Settled up</string>
+    <string name="paid_friend_splitwise">Paid %1$s (Splitwise)</string>
+    <string name="received_from_friend">Received from %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Preferences &amp; Material Theme</string>
+    <string name="display_name_label">Display Name</string>
+    <string name="monthly_income_target_label">Monthly Income Target (%1$s)</string>
+    <string name="apply_profile">Apply Profile</string>
+    <string name="currency_label">Currency</string>
+    <string name="dynamic_color_subtitle_long">Adapt UI palette from your wallpaper (off = Cyber-FinTech palette)</string>
+    <string name="replay_onboarding">Replay Welcome Onboarding</string>
+    <string name="clear_all_data">Clear All Data</string>
+
+    <!-- Split Validation Errors -->
+    <string name="split_err_amount_positive">Amount must be greater than zero.</string>
+    <string name="split_err_select_member">Select at least one member to split with.</string>
+    <string name="split_err_exact_mismatch">Exact amounts differ from total by %1$s</string>
+    <string name="split_err_percent_sum">Percentages must add up to 100%% (currently %1$s%%)</string>
+    <string name="split_err_shares_positive">Total shares must be greater than 0.</string>
+
+    <!-- Enums: Categories -->
+    <string name="cat_food">Food &amp; Dining</string>
+    <string name="cat_groceries">Groceries</string>
+    <string name="cat_transport">Transport</string>
+    <string name="cat_shopping">Shopping</string>
+    <string name="cat_housing">Housing &amp; Rent</string>
+    <string name="cat_utilities">Utilities</string>
+    <string name="cat_entertainment">Entertainment</string>
+    <string name="cat_health">Health &amp; Fitness</string>
+    <string name="cat_travel">Travel</string>
+    <string name="cat_subscriptions">Subscriptions</string>
+    <string name="cat_education">Education</string>
+    <string name="cat_salary">Salary</string>
+    <string name="cat_freelance">Freelance</string>
+    <string name="cat_investment">Investments</string>
+    <string name="cat_other">Other</string>
+
+    <!-- Enums: Payment Methods -->
+    <string name="pm_card">Card</string>
+    <string name="pm_upi">UPI / Instant</string>
+    <string name="pm_cash">Cash</string>
+    <string name="pm_bank_transfer">Bank Transfer</string>
+    <string name="pm_wallet">Digital Wallet</string>
+    <string name="pm_crypto">Crypto</string>
+
+    <!-- Enums: Recurrence -->
+    <string name="rec_weekly">Weekly</string>
+    <string name="rec_monthly">Monthly</string>
+    <string name="rec_yearly">Yearly</string>
+
+    <!-- Enums: Account Types -->
+    <string name="acc_checking">Checking</string>
+    <string name="acc_savings">Savings</string>
+    <string name="acc_credit_card">Credit Card</string>
+    <string name="acc_cash">Cash</string>
+    <string name="acc_wallet">Digital Wallet</string>
+    <string name="acc_investment">Investment</string>
+
+    <!-- Enums: Transaction Types -->
+    <string name="tx_type_expense">Expense</string>
+    <string name="tx_type_income">Income</string>
+    <string name="tx_type_transfer">Transfer</string>
+
+    <!-- Enums: Group Types -->
+    <string name="grp_home">Home</string>
+    <string name="grp_trip">Trip</string>
+    <string name="grp_couple">Couple</string>
+    <string name="grp_work">Work</string>
+    <string name="grp_friends">Friends</string>
+    <string name="grp_other">Other</string>
+
+    <!-- Enums: Split Types -->
+    <string name="split_equal">Equally</string>
+    <string name="split_exact">Exact</string>
+    <string name="split_percentage">Percent</string>
+    <string name="split_shares">Shares</string>
+
+    <!-- Enums: Analytics Period -->
+    <string name="period_this_month">This Month</string>
+    <string name="period_last_month">Last Month</string>
+    <string name="period_last_30_days">Last 30 Days</string>
+
+    <!-- Enums: Theme Mode -->
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+</resources>

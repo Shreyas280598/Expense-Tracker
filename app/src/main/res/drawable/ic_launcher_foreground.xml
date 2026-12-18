@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top-Left Orbital Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31.5,67 A26,26 0 0,1 67,31.5"
+        android:strokeWidth="5.2"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round" />
+    <!-- Bottom-Right Orbital Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M76.5,41 A26,26 0 0,1 41,76.5"
+        android:strokeWidth="5.2"
+        android:strokeColor="#A855F7"
+        android:strokeLineCap="round" />
+    <!-- Left Ledger Bar -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42,66 L42,56"
+        android:strokeWidth="5"
+        android:strokeColor="#34D399"
+        android:strokeLineCap="round" />
+    <!-- Center Rising Split Stem -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,66 L54,41"
+        android:strokeWidth="5"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round" />
+    <!-- Rising Split Chevron -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45,49 L54,39 L63,49"
+        android:strokeWidth="4.6"
+        android:strokeColor="#34D399"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Right Ledger Bar -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M66,66 L66,53"
+        android:strokeWidth="5"
+        android:strokeColor="#A855F7"
+        android:strokeLineCap="round" />
+</vector>
