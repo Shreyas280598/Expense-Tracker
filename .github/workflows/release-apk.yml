@@ -1,0 +1,149 @@
+name: Build & Publish Release APK
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Optional custom release tag (e.g. v1.0.1). Leave blank to auto-generate."
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-apk-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish-release:
+    name: Clean Build & Publish Signed Release APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Accept SDK licenses & install API 37.0
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "platforms;android-37.0" || true
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Decode & verify release keystore
+        id: signing
+        env:
+          KEYSTORE_B64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          KEYSTORE_PASS: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE_B64" ] || [ -z "$KEYSTORE_PASS" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASS" ]; then
+            echo "::error::Missing required release signing secrets. Set RELEASE_KEYSTORE_BASE64, RELEASE_KEYSTORE_PASSWORD, RELEASE_KEY_ALIAS, and RELEASE_KEY_PASSWORD in GitHub Secrets."
+            exit 1
+          fi
+          KEYSTORE_FILE="${RUNNER_TEMP}/release-keystore.jks"
+          echo "$KEYSTORE_B64" | base64 --decode > "$KEYSTORE_FILE"
+          echo "keystore_path=$KEYSTORE_FILE" >> "$GITHUB_OUTPUT"
+          echo "Production release signing configured."
+
+      - name: Clean build, test & assemble signed release APK
+        env:
+          RELEASE_KEYSTORE_PATH: ${{ steps.signing.outputs.keystore_path }}
+          RELEASE_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew clean :app:testDebugUnitTest :app:assembleRelease :app:bundleRelease --stacktrace --no-daemon
+
+      - name: Prepare signed release APK & AAB metadata
+        id: meta
+        env:
+          INPUT_RELEASE_TAG: ${{ github.event.inputs.release_tag }}
+        run: |
+          VERSION_NAME=$(grep -m1 'versionName' app/build.gradle.kts | sed -E 's/.*"([^"]+)".*/\1/')
+          if [ -z "$VERSION_NAME" ]; then
+            VERSION_NAME="1.0"
+          fi
+
+          if [ -n "$INPUT_RELEASE_TAG" ]; then
+            RELEASE_TAG="$INPUT_RELEASE_TAG"
+          elif [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            RELEASE_TAG="$GITHUB_REF_NAME"
+          else
+            RELEASE_TAG="v${VERSION_NAME}-build.${GITHUB_RUN_NUMBER}"
+          fi
+
+          SRC_APK="app/build/outputs/apk/release/app-release.apk"
+          SRC_AAB="app/build/outputs/bundle/release/app-release.aab"
+          APK_NAME="ExpenseTracker-${RELEASE_TAG}.apk"
+          AAB_NAME="ExpenseTracker-${RELEASE_TAG}.aab"
+
+          if [ ! -f "$SRC_APK" ]; then
+            echo "::error::Expected signed APK not found at $SRC_APK"
+            ls -la app/build/outputs/apk/release/ || true
+            exit 1
+          fi
+
+          mkdir -p dist
+          cp "$SRC_APK" "dist/${APK_NAME}"
+          if [ -f "$SRC_AAB" ]; then
+            cp "$SRC_AAB" "dist/${AAB_NAME}"
+          fi
+
+          echo "release_tag=${RELEASE_TAG}" >> "$GITHUB_OUTPUT"
+          echo "apk_name=${APK_NAME}" >> "$GITHUB_OUTPUT"
+          echo "apk_path=dist/${APK_NAME}" >> "$GITHUB_OUTPUT"
+          echo "aab_path=dist/${AAB_NAME}" >> "$GITHUB_OUTPUT"
+          echo "Prepared APK: dist/${APK_NAME} ($(du -h "dist/${APK_NAME}" | cut -f1))"
+
+      - name: Upload Release APK & AAB as workflow artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ExpenseTracker-${{ steps.meta.outputs.release_tag }}
+          path: dist/*
+          retention-days: 30
+
+      - name: Upload R8 mapping.txt artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: R8-mapping-${{ steps.meta.outputs.release_tag }}
+          path: app/build/outputs/mapping/release/mapping.txt
+          retention-days: 90
+
+      - name: Publish signed release to GitHub Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.release_tag }}
+          name: "Expense Tracker ${{ steps.meta.outputs.release_tag }}"
+          files: dist/*
+          generate_release_notes: true
+          make_latest: "true"
+          body: |
+            Production-signed clean release build for **Expense Tracker** (`${{ steps.meta.outputs.release_tag }}`).
+
+            - **Signed**: Production release keystore
+            - **Optimization**: Full-app R8 shrinking, obfuscation & resource shrinking
+            - **Artifacts**: APK + Play Store AAB
+            - **Commit**: `${{ github.sha }}`
+
+      - name: Clean up temporary keystore
+        if: always() && steps.signing.outputs.keystore_path != ''
+        run: rm -f "${{ steps.signing.outputs.keystore_path }}"
