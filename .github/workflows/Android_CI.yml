@@ -2,11 +2,11 @@ name: Android CI
 
 on:
   push:
-    branches: [ "develop", "main", "feature/*" ]
+    branches: [ "develop", "main", "release/*" ]
     tags:
       - "v*"
   pull_request:
-    branches: [ "develop", "feature/test/*" ]
+    branches: [ "develop", "feature/*" ]
   workflow_dispatch:
 
 permissions:
@@ -55,7 +55,7 @@ jobs:
           retention-days: 14
 
   build_job:
-    name: Building the Release APK
+    name: Building the Release AAB
     runs-on: ubuntu-latest
     needs: local_test_job
 
@@ -99,36 +99,40 @@ jobs:
           KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
           KEY_PASS: ${{ secrets.RELEASE_KEY_PASSWORD }}
         run: |
-          if [ -z "$KEYSTORE_B64" ] || [ -z "$KEYSTORE_PASS" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASS" ]; then
-            echo "::error::Missing signing secrets. Set RELEASE_KEYSTORE_BASE64, RELEASE_KEYSTORE_PASSWORD (or RELEASE_STORE_PASSWORD), RELEASE_KEY_ALIAS, and RELEASE_KEY_PASSWORD."
+          MISSING=""
+          [ -z "$KEYSTORE_B64" ] && MISSING="$MISSING RELEASE_KEYSTORE_BASE64"
+          [ -z "$KEYSTORE_PASS" ] && MISSING="$MISSING RELEASE_KEYSTORE_PASSWORD"
+          [ -z "$KEY_ALIAS" ] && MISSING="$MISSING RELEASE_KEY_ALIAS"
+          [ -z "$KEY_PASS" ] && MISSING="$MISSING RELEASE_KEY_PASSWORD"
+          if [ -n "$MISSING" ]; then
+            echo "::error::Missing signing secrets:$MISSING"
             exit 1
           fi
           KEYSTORE_FILE="${RUNNER_TEMP}/release-keystore.jks"
           echo "$KEYSTORE_B64" | base64 --decode > "$KEYSTORE_FILE"
           echo "keystore_path=$KEYSTORE_FILE" >> "$GITHUB_OUTPUT"
 
-      - name: Clean and Assemble Release APK
+      - name: Clean and Bundle Release AAB
         env:
           RELEASE_KEYSTORE_PATH: ${{ steps.signing.outputs.keystore_path }}
           RELEASE_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD || secrets.RELEASE_STORE_PASSWORD }}
           RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
           RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
-        run: ./gradlew clean :app:assembleRelease --stacktrace --no-daemon
+        run: ./gradlew clean :app:bundleRelease --stacktrace --no-daemon
 
-      - name: Verify APK signature
+      - name: Verify AAB signature
         run: |
-          APKSIGNER=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -n 1)
-          if [ -z "$APKSIGNER" ]; then
-            echo "::error::apksigner not found under $ANDROID_HOME/build-tools"
-            exit 1
-          fi
-          "$APKSIGNER" verify --print-certs app/build/outputs/apk/release/app-release.apk
+          AAB="app/build/outputs/bundle/release/app-release.aab"
+          VERIFY_OUT=$(jarsigner -verify "$AAB")
+          echo "$VERIFY_OUT"
+          echo "$VERIFY_OUT" | grep -q "jar verified"
+          keytool -printcert -jarfile "$AAB"
 
-      - name: Upload Release APK Artifact
+      - name: Upload Release AAB Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: expense-tracker-release-apk
-          path: app/build/outputs/apk/release/app-release.apk
+          name: expense-tracker-release-aab
+          path: app/build/outputs/bundle/release/app-release.aab
           retention-days: 30
 
       - name: Upload R8 Mapping Artifact
@@ -139,11 +143,11 @@ jobs:
           path: app/build/outputs/mapping/release/mapping.txt
           retention-days: 90
 
-      - name: Create GitHub Release and Upload APK
+      - name: Create GitHub Release and Upload AAB
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          files: app/build/outputs/apk/release/app-release.apk
+          files: app/build/outputs/bundle/release/app-release.aab
           generate_release_notes: true
 
       - name: Clean up temporary keystore
