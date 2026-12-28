@@ -83,6 +83,16 @@ ksp {
     arg("room.schemaLocation", "$projectDir/schemas")
 }
 
+// Keep Hilt/Room processors' kotlin-metadata-jvm aligned with the project Kotlin version.
+configurations.configureEach {
+    resolutionStrategy.eachDependency {
+        if (requested.group == "org.jetbrains.kotlin" && requested.name == "kotlin-metadata-jvm") {
+            useVersion(libs.versions.kotlin.get())
+            because("Match Kotlin compiler metadata version (${libs.versions.kotlin.get()}) for Hilt/Room processors")
+        }
+    }
+}
+
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
