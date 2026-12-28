@@ -61,13 +61,16 @@ android {
             if (hasReleaseSigning) {
                 signingConfig = signingConfigs.getByName("release")
             }
+            // Enables full R8 code shrinking, obfuscation, optimization, and
+            // optimized resource shrinking (AGP 9.0+ automatic). Also recognized
+            // by SonarQube static rules that expect the classic minify/proguard DSL.
+            // Custom rules continue to live in src/main/keepRules/*.keep.
             isMinifyEnabled = true
             isShrinkResources = true
-            // AGP 9.3+ DSL: enables full R8 code shrinking, obfuscation (minification),
-            // optimization, and optimized resource shrinking (rules in src/main/keepRules/*.keep).
-            optimization {
-                enable = true
-            }
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
         }
     }
     compileOptions {
