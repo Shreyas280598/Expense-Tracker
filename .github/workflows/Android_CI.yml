@@ -2,11 +2,11 @@ name: Android CI
 
 on:
   push:
-    branches: [ "develop", "main", "feature/*" ]
+    branches: [ "develop", "main", "release/*" ]
     tags:
       - "v*"
   pull_request:
-    branches: [ "develop", "feature/test/*" ]
+    branches: [ "develop", "feature/*" ]
   workflow_dispatch:
 
 permissions:
@@ -99,8 +99,13 @@ jobs:
           KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
           KEY_PASS: ${{ secrets.RELEASE_KEY_PASSWORD }}
         run: |
-          if [ -z "$KEYSTORE_B64" ] || [ -z "$KEYSTORE_PASS" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASS" ]; then
-            echo "::error::Missing signing secrets. Set RELEASE_KEYSTORE_BASE64, RELEASE_KEYSTORE_PASSWORD (or RELEASE_STORE_PASSWORD), RELEASE_KEY_ALIAS, and RELEASE_KEY_PASSWORD."
+          MISSING=""
+          [ -z "$KEYSTORE_B64" ] && MISSING="$MISSING RELEASE_KEYSTORE_BASE64"
+          [ -z "$KEYSTORE_PASS" ] && MISSING="$MISSING RELEASE_KEYSTORE_PASSWORD"
+          [ -z "$KEY_ALIAS" ] && MISSING="$MISSING RELEASE_KEY_ALIAS"
+          [ -z "$KEY_PASS" ] && MISSING="$MISSING RELEASE_KEY_PASSWORD"
+          if [ -n "$MISSING" ]; then
+            echo "::error::Missing signing secrets:$MISSING"
             exit 1
           fi
           KEYSTORE_FILE="${RUNNER_TEMP}/release-keystore.jks"

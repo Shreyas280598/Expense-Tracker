@@ -17,8 +17,8 @@ android {
         applicationId = "com.three.tech.expencetracker"
         minSdk = 24
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 3
+        versionName = "1.0.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -61,13 +61,16 @@ android {
             if (hasReleaseSigning) {
                 signingConfig = signingConfigs.getByName("release")
             }
+            // Enables full R8 code shrinking, obfuscation, optimization, and
+            // optimized resource shrinking (AGP 9.0+ automatic). Also recognized
+            // by SonarQube static rules that expect the classic minify/proguard DSL.
+            // Custom rules continue to live in src/main/keepRules/*.keep.
             isMinifyEnabled = true
             isShrinkResources = true
-            // AGP 9.3+ DSL: enables full R8 code shrinking, obfuscation (minification),
-            // optimization, and optimized resource shrinking (rules in src/main/keepRules/*.keep).
-            optimization {
-                enable = true
-            }
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
         }
     }
     compileOptions {
@@ -81,6 +84,16 @@ android {
 
 ksp {
     arg("room.schemaLocation", "$projectDir/schemas")
+}
+
+// Keep Hilt/Room processors' kotlin-metadata-jvm aligned with the project Kotlin version.
+configurations.configureEach {
+    resolutionStrategy.eachDependency {
+        if (requested.group == "org.jetbrains.kotlin" && requested.name == "kotlin-metadata-jvm") {
+            useVersion(libs.versions.kotlin.get())
+            because("Match Kotlin compiler metadata version (${libs.versions.kotlin.get()}) for Hilt/Room processors")
+        }
+    }
 }
 
 dependencies {
